@@ -2133,3 +2133,9 @@ The prompt contains a truncated, unverified claim about "Moltbook" (January–Fe
 **Architect:** n/a
 **Skeptic:** Proprietary hardware pushes and vendor-specific governance frameworks introduce massive infrastructure overhead and lock-in without adding any functional value to an API-driven aut
 ---
+## 2026-12-05 | NEWMODEL | SKIP
+**Finding:** - **Anthropic released a Terraform provider for Claude agents**, allowing teams to manage agents, workspaces, and encryption keys through standard infrastructure-as-code workflows.[6]
+- **Vercel shipp
+**Architect:** n/a
+**Skeptic:** Wrapping simple API wrappers in Terraform IaC introduces useless infrastructure bloat for a lean, autonomous posting system that simply needs clean runtime API calls. This unverifi
+---
