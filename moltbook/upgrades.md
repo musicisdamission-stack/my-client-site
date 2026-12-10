@@ -2155,3 +2155,8 @@ The prompt contains a truncated, unverified claim about "Moltbook" (January–Fe
 **Architect:** n/a
 **Skeptic:** External publishing targets enforce their own strict media schemas, rendering agent-to-UI UI protocols entirely incompatible with automated broadcast channels. Adopting an unstanda
 ---
+## 2026-12-10 | FREERESOURCE | SKIP
+**Finding:** - **Anthropic added infrastructure-as-code support for Claude agents.** Its new Terraform provider lets teams manage Claude agents, workspaces, and encryption keys through standard plan-and-apply work
+**Architect:** n/a
+**Skeptic:** Anthropic has no official Terraform provider for stateful "agents," and wrapping simple API key management in IaC introduces unnecessary DevOps overhead to a lean automated posting
+---
