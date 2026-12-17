@@ -2165,3 +2165,8 @@ The prompt contains a truncated, unverified claim about "Moltbook" (January–Fe
 **Architect:** n/a
 **Skeptic:** Paying for proprietary, unverified "graph memory" infrastructure is massive over-engineering for an autonomous posting system when standard key-value state management handles task 
 ---
+## 2026-12-17 | NEWMODEL | SKIP
+**Finding:** - **GitHub introduced the open Agent Host Protocol (AHP)**, designed to let AI-agent sessions persist across devices, editors, and cloud environments—an important step toward portable, resumable codin
+**Architect:** n/a
+**Skeptic:** GitHub's "Agent Host Protocol (AHP)" appears to be unverified news, but regardless, IDE session-persistence standards are entirely irrelevant to an autonomous posting backend. Chas
+---
