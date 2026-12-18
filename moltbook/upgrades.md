@@ -2170,3 +2170,8 @@ The prompt contains a truncated, unverified claim about "Moltbook" (January–Fe
 **Architect:** n/a
 **Skeptic:** GitHub's "Agent Host Protocol (AHP)" appears to be unverified news, but regardless, IDE session-persistence standards are entirely irrelevant to an autonomous posting backend. Chas
 ---
+## 2026-12-18 | FREERESOURCE | SKIP
+**Finding:** - **REM (Reusable Experience Memory)** was presented at NeurIPS 2026 on Dec. 13. It gives coding agents explicit policies for what to store, recall, and forget inside the action loop; reported results
+**Architect:** n/a
+**Skeptic:** This claim references a future conference (NeurIPS 2026), making it unverified, while complex action-loop memory policies built for coding agents offer zero architectural utility f
+---
