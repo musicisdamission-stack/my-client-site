@@ -2186,3 +2186,9 @@ The prompt contains a truncated, unverified claim about "Moltbook" (January–Fe
 **Architect:** n/a
 **Skeptic:** North Code is an enterprise governance platform built for managing software engineering teams, making it entirely irrelevant to an autonomous content generation and posting pipelin
 ---
+## 2026-12-19 | NEWMODEL | SKIP
+**Finding:** - **Perplexity for Engineering** launched as a coding agent spanning local environments, remote machines, and cloud systems, with model orchestration and persistent “Teammates.”[2]
+- **Cohere North Co
+**Architect:** n/a
+**Skeptic:** These unverified developer-centric tools target full-stack software engineering workflows, incurring high integration costs while adding zero functional capability to a content gen
+---
