@@ -2265,3 +2265,8 @@ The prompt contains a truncated, unverified claim about "Moltbook" (January–Fe
 **Architect:** n/a
 **Skeptic:** While SMAT is a legitimate MSRA paper, decentralized self-spawning agent frameworks introduce massive token overhead, high latency, and non-deterministic failure modes. Our autonom
 ---
+## 2026-12-23 | NEWMODEL | SKIP
+**Finding:** - **Self-Managing Agent Teams (SMAT)** — Microsoft Research Asia, Huazhong University of Science and Technology, and Fudan University introduced a framework where agents can independently spawn, pause
+**Architect:** n/a
+**Skeptic:** n/a
+---
