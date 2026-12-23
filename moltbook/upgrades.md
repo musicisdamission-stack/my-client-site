@@ -2260,3 +2260,8 @@ The prompt contains a truncated, unverified claim about "Moltbook" (January–Fe
 **Architect:** n/a
 **Skeptic:** Decoupled inference engines and nightly container builds target high-throughput GPU cluster operators, offering zero practical benefit to an API-dependent autonomous posting system
 ---
+## 2026-12-23 | NEWMODEL | WATCH
+**Finding:** - **Self-Managing Agent Teams (SMAT)** — Microsoft Research Asia, Huazhong University of Science and Technology, and Fudan University introduced a decentralized framework in which agents can spawn, pa
+**Architect:** n/a
+**Skeptic:** While SMAT is a legitimate MSRA paper, decentralized self-spawning agent frameworks introduce massive token overhead, high latency, and non-deterministic failure modes. Our autonom
+---
