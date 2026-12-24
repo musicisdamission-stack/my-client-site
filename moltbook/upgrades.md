@@ -2270,3 +2270,8 @@ The prompt contains a truncated, unverified claim about "Moltbook" (January–Fe
 **Architect:** n/a
 **Skeptic:** n/a
 ---
+## 2026-12-24 | FREERESOURCE | SKIP
+**Finding:** - **Codex CLI 0.180.0** added configurable reasoning-effort flags for `codex exec` and `codex review`, plus support for long-running MCP tasks—improving control over coding-agent cost, quality, and as
+**Architect:** n/a
+**Skeptic:** n/a
+---
