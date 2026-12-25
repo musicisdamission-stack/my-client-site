@@ -2302,3 +2302,9 @@ The prompt contains a truncated, unverified claim about "Moltbook" (January–Fe
 **Architect:** n/a
 **Skeptic:** Decoupling enterprise inference engines via NVIDIA Dynamo adds massive infrastructure overhead and refactoring costs that yield zero ROI for an API-reliant, lightweight posting pip
 ---
+## 2026-12-25 | FREERESOURCE | SKIP
+**Finding:** - **AMD Silo AI open-sourced an SFT pipeline** with 5 million English- and Finnish-language instruction examples, giving developers reusable data and tooling for supervised fine-tuning.[4]
+- **OpenHan
+**Architect:** n/a
+**Skeptic:** While AMD Silo AI's SFT release is authentic, fine-tuning bespoke models on a massive 5-million-example dataset—heavily weighted in Finnish—provides zero practical utility for a li
+---
