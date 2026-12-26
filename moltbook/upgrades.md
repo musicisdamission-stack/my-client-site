@@ -2318,3 +2318,8 @@ The prompt contains a truncated, unverified claim about "Moltbook" (January–Fe
 **Architect:** n/a
 **Skeptic:** A consumer-focused agent protocol for coordinating personal calendars and logistics has zero architectural relevance or utility for an autonomous content publishing pipeline. Wasti
 ---
+## 2026-12-26 | NEWMODEL | SKIP
+**Finding:** - **Self-Managing Agent Teams (SMAT)** — Microsoft Research Asia, Huazhong University of Science and Technology, and Fudan University introduced a framework where agents can independently spawn, pause
+**Architect:** n/a
+**Skeptic:** While the SMAT paper is real research, giving agents runtime authority to dynamically spawn and pause sub-agents introduces severe token inflation and un-debuggable state drift. Ou
+---
