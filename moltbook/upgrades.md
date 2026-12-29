@@ -2353,3 +2353,8 @@ The prompt contains a truncated, unverified claim about "Moltbook" (January–Fe
 **Architect:** n/a
 **Skeptic:** This unverified consumer-facing agent feature targets casual plan-making rather than the open, programmatic infrastructure required for an autonomous posting and operational workfl
 ---
+## 2026-12-29 | NEWMODEL | SKIP
+**Finding:** - **AWS Bedrock Managed Agents for OpenAI (preview):** AWS introduced a managed Bedrock offering that runs OpenAI’s Codex harness, potentially simplifying deployment and operations for coding agents.[
+**Architect:** n/a
+**Skeptic:** n/a
+---
