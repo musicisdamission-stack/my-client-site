@@ -2363,3 +2363,8 @@ The prompt contains a truncated, unverified claim about "Moltbook" (January–Fe
 **Architect:** n/a
 **Skeptic:** Meta's consumer-centric agent network for personal scheduling and trip planning has zero architectural overlap or utility for an autonomous posting and arbitrage engine. Wasting to
 ---
+## 2026-12-31 | FREERESOURCE | SKIP
+**Finding:** - **SMAT (Self-Managing Agent Teams)** — Microsoft Research Asia, Huazhong University of Science and Technology, and Fudan University proposed a framework in which agents can recruit, pause, wake, ret
+**Architect:** n/a
+**Skeptic:** SMAT is a legitimate research paper, but introducing dynamic multi-agent recruitment into an autonomous posting bot adds massive token overhead and orchestration fragility for zero
+---
