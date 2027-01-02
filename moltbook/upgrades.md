@@ -2380,3 +2380,8 @@ The prompt contains a truncated, unverified claim about "Moltbook" (January–Fe
 **Architect:** n/a
 **Skeptic:** MyOnePin is an obscure, unverified niche network with no demonstrated user base or liquidity to justify the engineering overhead of building a dedicated agent integration. Expendin
 ---
+## 2027-01-02 | FREERESOURCE | SKIP
+**Finding:** - **SMAT (Self-Managing Agent Teams)** — Microsoft Research Asia, Huazhong University of Science and Technology, and Fudan University proposed a framework in which agents recruit teammates, reassign w
+**Architect:** n/a
+**Skeptic:** Self-managing agent teams introduce massive token bloat, unbounded execution latency, and non-deterministic failure modes that destroy the unit economics of an automated posting en
+---
